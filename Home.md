@@ -70,11 +70,11 @@ then do:
 
 Now you are ready to collaborate!!
 
-## 4.- Push to github Add/modify or delete files LOCALLY, and when you are happy with your changes simply do:
+## 4.- Push to github
 
+Add/modify or delete files LOCALLY only, and when you are happy with your changes simply do:
 
 `git add .`
-
 
 ("." is for all files/folders, you can also add a single file by adding the path to the file and the file name example: git add newfile)
 
@@ -90,7 +90,7 @@ then do the commit and add a short description (or a longer one using your favor
 
 `git push --set-upstream upstream sharepoint-name`
 
-5.- Pull request:
+## 5.- Pull request:
 
 At this point, you are ready to make a pull request to the original repository.
 

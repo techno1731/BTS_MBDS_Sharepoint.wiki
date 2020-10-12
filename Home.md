@@ -10,7 +10,7 @@
 
 **0.3** Create folder in your system where you will store locally all the content from the repo, open a terminal/console and navigate to the folder you just created (example: cd /myfolder/).
 
-## 1.- Follow the steps from here: 
+## 1.- Follow the steps from here up to the point of forking the repo online: 
 
 https://docs.github.com/en/enterprise-server@2.20/github/getting-started-with-github/fork-a-repo
 

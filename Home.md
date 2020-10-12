@@ -24,7 +24,9 @@ If you don't have one or don't know what SSH key is do:
 
 `git clone https://github.com/techno1731/BTS_MBDS_Sharepoint.git .`
 
-## 3.- Create your own branch to avoid deleting and/or modifying files by mistake (change "name" for your name or whatever you like that no one else can think about) but first you need to set up the remote to update from:
+## 3.- Create your own branch
+
+This in order to avoid deleting and/or modifying files by mistake (change "name" for your name or whatever you like that no one else can think about) but first you need to set up the remote to update from:
 
 To get latest content from the master branch do:
 

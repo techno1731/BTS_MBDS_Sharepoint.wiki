@@ -8,7 +8,7 @@
 
 **0.2** Set-up Git on your machine: https://docs.github.com/en/enterprise-server@2.20/github/getting-started-with-github/set-up-git
 
-**0.3 **Create folder in your system where you will store locally all the content from the repo, open a terminal/console and navigate to the folder you just created (example: cd /myfolder/).
+**0.3** Create folder in your system where you will store locally all the content from the repo, open a terminal/console and navigate to the folder you just created (example: cd /myfolder/).
 
 ## 1.- Follow the steps from here: 
 
